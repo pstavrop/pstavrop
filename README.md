@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Peter
 
-<!--
-**pstavrop/pstavrop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Account Executive who codes.** From digital marketing to cold calling to account management at Google, I've worked every stage of B2B sales. Now I build tools and other cool things with code.
 
-Here are some ideas to get you started:
+## Toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools |
+| --- | --- |
+| **AI & code** | Claude Code, ChatGPT, Codex, Google AI Studio, Gemini, Google Antigravity |
+| **Sales tech** | Salesforce, Outreach, Gong, ZoomInfo, LinkedIn Sales Navigator |
+| **Marketing & web** | Google Ads, Google Analytics, Google Tag Manager, Meta Pixel, WordPress, HTML, CSS, Squarespace, Wix, SEO |
+
+## Background
+
+- MBA, Roosevelt University, Chicago, IL
+- B.S. in Computer Information Systems, DeVry University, Chicago, IL
+
+## Now
+
+I started building here in Q4 2026. Most repos stay private while they're in progress, and the activity graph shows the work.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/pstavrop)
